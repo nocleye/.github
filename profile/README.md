@@ -28,9 +28,14 @@ We build tools for teams that run their own APIs and want a single, clear place 
 
 ## What we make
 
-The **Nocleye API Gateway** is a self-hosted entry point for your backend services, configured with one YAML file. It is in beta today, and we are working toward a stable release.
+The **Nocleye API Gateway** is a self-hosted entry point for your backend services, configured with one YAML file. It is in beta today, and we are working toward a stable release. Run it with Docker, as a Linux binary, or on Kubernetes with the Helm chart.
 
-Learn more in the [api-gateway repository](https://github.com/nocleye/api-gateway) and the [documentation](https://nocleye.com/docs/).
+| Repository | What is in it |
+|---|---|
+| [api-gateway](https://github.com/nocleye/api-gateway) | Release notes, examples for the tutorials and a local Kubernetes lab |
+| [api-gateway-helm](https://github.com/nocleye/api-gateway-helm) | The Helm chart, published at `oci://registry-1.docker.io/nocleye/api-gateway-chart` |
+
+Learn more in the [documentation](https://nocleye.com/docs/).
 
 ## Get in touch
 
